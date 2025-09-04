@@ -1,0 +1,155 @@
+css
+Copy code
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* App container */
+.todo-app {
+  max-width: 500px;
+  width: 100%;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+h4 {
+  margin: 15px 0;
+  color: #333;
+}
+
+/* Input & Add Task */
+.todo-container {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.todo-container input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid #764ba2;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.todo-container input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.5);
+}
+
+/* Buttons */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #764ba2;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Special Buttons */
+.clear-btn {
+  margin-bottom: 10px;
+  background: tomato;
+  color: white;
+}
+.clear-btn:hover {
+  background: crimson;
+}
+
+/* Groups of buttons */
+.filter-buttons,
+.bulk-buttons {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+}
+
+li {
+  background: #f8f8ff;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+  animation: slideIn 0.3s ease-in-out;
+}
+
+li:hover {
+  background: #ececff;
+}
+
+/* Completed task */
+.completed {
+  text-decoration: line-through;
+  color: gray !important;
+}
+
+/* Action buttons inside task */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
